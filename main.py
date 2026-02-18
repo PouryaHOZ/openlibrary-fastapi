@@ -11,10 +11,10 @@ app.add_middleware(
     allow_origins= [
     "http://localhost:5500",
     "http://127.0.0.1:5500",
-     "null" ],             # Allows specific origins
+     "null" ],
     allow_credentials=True,
-    allow_methods=["*"],               # Allows all HTTP methods (GET, POST, etc.)
-    allow_headers=["*"],               # Allows all headers
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 # Defining books for search
